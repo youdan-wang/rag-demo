@@ -1,0 +1,13 @@
+fastapi>=0.110
+uvicorn>=0.29
+python-multipart>=0.0.9
+openai>=1.30
+langchain-chroma>=0.1
+langchain-community>=0.2
+langchain-text-splitters
+langchain-huggingface
+chromadb>=0.5
+pypdf>=4.0
+python-docx>=1.1
+docx2txt
+sentence-transformers>=2.7

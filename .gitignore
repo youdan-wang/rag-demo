@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# 虚拟环境与本地模型（都很大，不进仓库）
+.venv/
+models/
+data/
+
+# 运行产物
+boot.log
+*.log
+
+# 真实密钥：config.py 里有 API Key，绝不提交
+app/config.py
+.env
+
+# 打包暂存
+_发布暂存/
+发布包/
+
+# 原始压缩包解压出来的备份，不提交
+_原始备份/
