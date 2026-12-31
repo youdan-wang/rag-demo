@@ -1,5 +1,8 @@
 # 企业知识库问答（RAG 最小完整项目）
 
+仓库地址：https://github.com/youdan-wang/rag-demo
+技术栈：FastAPI · LangChain · Chroma · 豆包模型（火山方舟） · text2vec-base-chinese
+
 对应岗位：AI 应用工程师 / 大模型解决方案工程师
 包含能力：大模型 API 接入、RAG 检索、文档上传入库、缓存、引用溯源、相关度兜底（防硬编）、流式输出、FastAPI 后端接口。
 
